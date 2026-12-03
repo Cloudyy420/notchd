@@ -4,15 +4,16 @@ A small, lean bar that lives around your MacBook's notch. Hover over the notch a
 
 - **Music**: Spotify, Apple Music, YouTube Music and other players, with artwork, controls and
   seeking. When several apps play, pick which one the notch shows.
-- **Claude Code and Codex**: what your sessions are doing, your usage limits, and a light and
-  a sound when one finishes.
+- **Claude Code, Codex and Antigravity CLI**: what your sessions are doing, your usage limits
+  (Claude Code and Codex), and a light and a sound when one finishes.
 - **Focus**: a pomodoro timer, and a task list whose tasks can ring as reminders.
-- **System**: CPU, memory, disk and a speed test.
+- **System**: CPU and memory with the apps using most of each, and a speed test.
 - **Devices**: your Bluetooth devices with their battery levels, and a warning when one runs low.
 - **Shelf**: park files in the notch and drag them out later.
 
 On a screen without a notch (an external monitor, or a Mac without one), notchd is a thin line
-at the top centre of the screen.
+at the top centre of the screen. On a Mac without a notch, music and the rest show in a small
+black pill around that line.
 
 ## Install
 
@@ -43,5 +44,5 @@ artwork and the buttons) and use Bluetooth (for the devices tab). Click Allow.
 
 ## Remove
 
-If you connected Claude Code or Codex, switch those off in Settings › Coding Agent first. Then
+If you connected Claude Code, Codex or Antigravity, switch those off in Settings › Coding Agent first. Then
 right-click the notch › Quit notchd, and move notchd from Applications to the Bin.
