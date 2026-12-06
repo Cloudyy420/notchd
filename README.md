@@ -51,15 +51,18 @@ same pages as on the Mac (music, coding agents, focus, system, devices, shelf, c
 
 Also on Windows:
 
-- **Send to Phone**: send a file from the Shelf, a copied text or image from the clipboard,
-  or text you drop on the bar, to any phone. Right-click › Send to Phone… shows a QR code: scan
-  it with your phone's camera (phone and PC on the same Wi-Fi) and download it in the phone's
-  browser. No app or account; it goes straight from your PC to the phone, and the link stops
+- **Send to Phone**: send files from the Shelf, copied texts and images from the clipboard,
+  or text you drop on the bar, to any phone. Select what to send (click, Ctrl+click,
+  Shift+click, or Select all; in the clipboard, the Select button), then Send to Phone: a QR
+  code appears. Scan it with your phone's camera (phone and PC on the same Wi-Fi) and download
+  everything at once as a zip, or each item on its own, in the phone's browser. No app or account; it goes straight from your PC to the phone, and the link stops
   working when you press Done (or after 5 minutes). Share… opens Windows' Share panel instead,
   for Phone Link or Quick Share. The first time, Windows Firewall asks whether notchd may accept
   connections: allow it on private networks.
 - **Glass theme**: the palette button at the top right switches between Black and Glass, a
   frosted, see-through bar.
+- **Shelf**: every file in a scrolling row; select several and send, remove or drag them
+  together. Settings › Shelf › Stay open keeps the bar open on the Shelf (off by default).
 - **Reorder tasks** by dragging them in the Focus page's list.
 - With **Show activities** off, a working coding agent sweeps its colours along the line.
 - Plugging in a laptop shows the battery level in a small green pill.
