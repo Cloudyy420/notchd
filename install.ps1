@@ -97,10 +97,10 @@ function Install-Notchd {
         # The running copy makes way. Coding agents' hooks may be running it for a few
         # milliseconds: retry the copy briefly.
         Get-Process notchd -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $exe } | Stop-Process -Force
-        foreach ($try in 1..30) {
+        foreach ($try in 1..100) {
             try { Copy-Item $download $exe -Force; break }
             catch {
-                if ($try -eq 30) { Write-Host "Couldn't replace $exe. Quit notchd and try again." -ForegroundColor Red; return }
+                if ($try -eq 100) { Write-Host "Couldn't replace $exe. Quit notchd and try again." -ForegroundColor Red; return }
                 Start-Sleep -Milliseconds 100
             }
         }

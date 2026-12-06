@@ -49,6 +49,21 @@ notchd for Windows is newer and has its own version numbers (releases tagged `wi
 It is a thin line at the top centre of the screen: hover over it and the bar opens, with the
 same pages as on the Mac (music, coding agents, focus, system, devices, shelf, clipboard).
 
+Also on Windows:
+
+- **Send to Phone**: send a file from the Shelf, a copied text or image from the clipboard,
+  or text you drop on the bar, to any phone. Right-click › Send to Phone… shows a QR code: scan
+  it with your phone's camera (phone and PC on the same Wi-Fi) and download it in the phone's
+  browser. No app or account; it goes straight from your PC to the phone, and the link stops
+  working when you press Done (or after 5 minutes). Share… opens Windows' Share panel instead,
+  for Phone Link or Quick Share. The first time, Windows Firewall asks whether notchd may accept
+  connections: allow it on private networks.
+- **Glass theme**: the palette button at the top right switches between Black and Glass, a
+  frosted, see-through bar.
+- **Reorder tasks** by dragging them in the Focus page's list.
+- With **Show activities** off, a working coding agent sweeps its colours along the line.
+- Plugging in a laptop shows the battery level in a small green pill.
+
 Open PowerShell and paste:
 
 ```powershell
@@ -64,9 +79,12 @@ code-signed, so if you download it by hand from a
 [release](https://github.com/Cloudyy420/notchd/releases), SmartScreen may warn (More info ›
 Run anyway).
 
-To remove it: switch off any coding agents in Settings › Coding Agent and Open at login in
-Settings › General, right-click the line › Quit notchd, then delete the `%LOCALAPPDATA%\notchd`
-folder and the notchd shortcut in the Start menu.
+To remove it: Settings › Apps › Installed apps › notchd › Uninstall. It disconnects the coding
+agents notchd connected, turns off Open at login and deletes notchd's folder
+(`%LOCALAPPDATA%\notchd`, with its tasks and settings) and its Start menu shortcut. notchd
+0.1.0 is not in that list: switch off any coding agents in Settings › Coding Agent and Open at
+login in Settings › General, right-click the line › Quit notchd, then delete the
+`%LOCALAPPDATA%\notchd` folder and the notchd shortcut in the Start menu.
 
 ## Remove (Mac)
 
