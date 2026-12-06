@@ -4,8 +4,9 @@ A small, lean bar that lives around your MacBook's notch. Hover over the notch a
 
 - **Music**: Spotify, Apple Music, YouTube Music and other players, with artwork, controls and
   seeking. When several apps play, pick which one the notch shows.
-- **Claude Code, Codex and Antigravity CLI**: what your sessions are doing, your usage limits
-  (Claude Code and Codex), and a light and a sound when one finishes.
+- **Claude Code, Codex, Antigravity CLI and opencode**: what your sessions are doing, your usage
+  limits (Claude Code and Codex; for opencode, the context's fill, the cost, and any limit
+  reached), and a light and a sound when one finishes.
 - **Focus**: a pomodoro timer, and a task list whose tasks can ring as reminders.
 - **System**: CPU and memory with the apps using most of each, and a speed test.
 - **Devices**: your Bluetooth devices with their battery levels, and a warning when one runs low.
@@ -42,7 +43,32 @@ version is out. Click Install and Restart.
 The first time you use them, macOS asks whether notchd may control Spotify or Music (for the
 artwork and the buttons) and use Bluetooth (for the devices tab). Click Allow.
 
-## Remove
+## Windows
 
-If you connected Claude Code, Codex or Antigravity, switch those off in Settings › Coding Agent first. Then
+notchd for Windows is newer and has its own version numbers (releases tagged `windows-v…`).
+It is a thin line at the top centre of the screen: hover over it and the bar opens, with the
+same pages as on the Mac (music, coding agents, focus, system, devices, shelf, clipboard).
+
+Open PowerShell and paste:
+
+```powershell
+irm https://raw.githubusercontent.com/Cloudyy420/notchd/main/install.ps1 | iex
+```
+
+It downloads the latest Windows release, checks it against the release's checksum, puts it in
+`%LOCALAPPDATA%\notchd`, adds notchd to the Start menu and starts it. You can read
+[the script](install.ps1) first. To update later: Settings › General › Updates (the gear in the open bar) says when a new version is out; click Install and Restart.
+
+Needs 64-bit Windows 10 or 11. notchd for Windows is a single `notchd.exe` that is not
+code-signed, so if you download it by hand from a
+[release](https://github.com/Cloudyy420/notchd/releases), SmartScreen may warn (More info ›
+Run anyway).
+
+To remove it: switch off any coding agents in Settings › Coding Agent and Open at login in
+Settings › General, right-click the line › Quit notchd, then delete the `%LOCALAPPDATA%\notchd`
+folder and the notchd shortcut in the Start menu.
+
+## Remove (Mac)
+
+If you connected Claude Code, Codex, Antigravity or opencode, switch those off in Settings › Coding Agent first. Then
 right-click the notch › Quit notchd, and move notchd from Applications to the Bin.
