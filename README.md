@@ -7,14 +7,29 @@ A small, lean bar that lives around your MacBook's notch. Hover over the notch a
 - **Claude Code, Codex, Antigravity CLI and opencode**: what your sessions are doing, your usage
   limits (Claude Code and Codex; for opencode, the context's fill, the cost, and any limit
   reached), and a light and a sound when one finishes.
-- **Focus**: a pomodoro timer, and a task list whose tasks can ring as reminders.
+- **Focus**: a pomodoro timer, and a task list whose tasks can ring as reminders (drag a task
+  to reorder it).
 - **System**: CPU and memory with the apps using most of each, and a speed test.
 - **Devices**: your Bluetooth devices with their battery levels, and a warning when one runs low.
-- **Shelf**: park files in the notch and drag them out later.
+- **Shelf**: park files in the notch and drag them out later. Select several (click, ⌘-click,
+  ⇧-click, or Select all) to send, remove or drag them together. Settings › Shelf › Stay open
+  keeps the notch open on the Shelf (off by default).
+- **Clipboard**: the texts and images you copied lately; click one to copy it again, or drag it
+  out.
+- **Send to Phone**: send files and folders from the Shelf, copied texts and images from the
+  clipboard, or text you drop on the notch, to any phone. Select what to send, then Send to
+  Phone: a QR code appears. Scan it with your phone's camera (phone and Mac on the same Wi-Fi)
+  and download everything at once as a zip, or each item on its own, in the phone's browser. No
+  app or account; it goes straight from your Mac to the phone, and the link stops working when
+  you press Done (or after 5 minutes). Share… opens macOS's share menu (AirDrop, Messages, Mail)
+  instead. The first time, macOS may ask whether notchd may accept incoming connections: allow it.
+- **Glass theme**: the palette button at the top right switches between Black and Glass (Liquid
+  Glass on macOS 26).
 
 On a screen without a notch (an external monitor, or a Mac without one), notchd is a thin line
 at the top centre of the screen. On a Mac without a notch, music and the rest show in a small
-black pill around that line.
+black pill around that line (Settings › Notch › Show activities); with it off, a working coding
+agent sweeps its colours along the line.
 
 ## Install
 
@@ -47,25 +62,13 @@ artwork and the buttons) and use Bluetooth (for the devices tab). Click Allow.
 
 notchd for Windows is newer and has its own version numbers (releases tagged `windows-v…`).
 It is a thin line at the top centre of the screen: hover over it and the bar opens, with the
-same pages as on the Mac (music, coding agents, focus, system, devices, shelf, clipboard).
+same pages as on the Mac (music, coding agents, focus, system, devices, shelf, clipboard), Send
+to Phone (files from the Shelf; Ctrl+click instead of ⌘-click; Share… opens Windows' Share
+panel, for Phone Link or Quick Share; the first time, Windows Firewall asks whether notchd may
+accept connections: allow it on private networks), and the Glass theme (frosted, see-through).
+With Show activities off, a working coding agent sweeps its colours along the line.
 
-Also on Windows:
-
-- **Send to Phone**: send files from the Shelf, copied texts and images from the clipboard,
-  or text you drop on the bar, to any phone. Select what to send (click, Ctrl+click,
-  Shift+click, or Select all; in the clipboard, the Select button), then Send to Phone: a QR
-  code appears. Scan it with your phone's camera (phone and PC on the same Wi-Fi) and download
-  everything at once as a zip, or each item on its own, in the phone's browser. No app or account; it goes straight from your PC to the phone, and the link stops
-  working when you press Done (or after 5 minutes). Share… opens Windows' Share panel instead,
-  for Phone Link or Quick Share. The first time, Windows Firewall asks whether notchd may accept
-  connections: allow it on private networks.
-- **Glass theme**: the palette button at the top right switches between Black and Glass, a
-  frosted, see-through bar.
-- **Shelf**: every file in a scrolling row; select several and send, remove or drag them
-  together. Settings › Shelf › Stay open keeps the bar open on the Shelf (off by default).
-- **Reorder tasks** by dragging them in the Focus page's list.
-- With **Show activities** off, a working coding agent sweeps its colours along the line.
-- Plugging in a laptop shows the battery level in a small green pill.
+Also on Windows: plugging in a laptop shows the battery level in a small green pill.
 
 Open PowerShell and paste:
 
